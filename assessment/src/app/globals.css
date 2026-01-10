@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #39B54A;
+  --color-text-primary: #111111;
+  --color-text-secondary: #666666;
+  --radius-base: 0.5rem;
+}
+
+body {
+  @apply bg-white text-text-primary;
+}
